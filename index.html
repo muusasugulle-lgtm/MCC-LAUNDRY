@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MCC Laundry - Professional Laundry & Dry Cleaning Services in Wadada Guureeye.">
+    <title>MCC Laundry | Professional Dry Cleaning & Laundry Services</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        // Protect the page - Client Side
+        if (localStorage.getItem('mcc_isLoggedIn') !== 'true') {
+            window.location.href = 'login.html';
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="#" class="logo">MCC LAUNDRY</a>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#location">Location</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Professional Laundry & <br>Dry Cleaning Services</h1>
+            <p>Experience the best care for your clothes. We provide premium washing, dry cleaning, and folding services
+                with free pickup and delivery.</p>
+            <div class="hero-buttons">
+                <a href="#order" class="btn btn-primary">Book a Pickup</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>What We Offer</h2>
+                <p>We take care of all your laundry needs with professionalism and care.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Dry Cleaning -->
+                <div class="service-card">
+                    <img src="dry_cleaning.png" alt="Dry Cleaning" class="service-img">
+                    <div class="service-content">
+                        <h3>Dry Cleaning</h3>
+                        <p>Specialized care for delicate fabrics. We ensure your suits, dresses, and formal wear look
+                            brand new.</p>
+                    </div>
+                </div>
+
+                <!-- Wash & Laundry -->
+                <div class="service-card">
+                    <img src="wash_laundry.png" alt="Wash & Laundry" class="service-img">
+                    <div class="service-content">
+                        <h3>Wash & Laundry</h3>
+                        <p>Everyday laundry washing and folding. Perfect for t-shirts, jeans, and daily wear.</p>
+                    </div>
+                </div>
+
+                <!-- Curtain Laundry -->
+                <div class="service-card">
+                    <img src="curtains.png" alt="Curtain Laundry" class="service-img">
+                    <div class="service-content">
+                        <h3>Curtain Laundry</h3>
+                        <p>Deep cleaning for curtains and drapes to remove dust and allergens, restoring their
+                            freshness.</p>
+                    </div>
+                </div>
+
+                <!-- Suits Cleaning -->
+                <div class="service-card">
+                    <img src="suits.png" alt="Suits Cleaning" class="service-img">
+                    <div class="service-content">
+                        <h3>Suits Cleaning</h3>
+                        <p>Expert suit cleaning and pressing. We maintain the shape and fabric quality of your premium
+                            suits.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Process -->
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Working Process</h2>
+                <p>Simple, fast, and convenient.</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3>Order Placed</h3>
+                        <p>Book a service via WhatsApp or call us.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-icon">
+                        <i class="fas fa-truck-pickup"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3>Free Pickup</h3>
+                        <p>We collect your laundry from your doorstep.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3>Dry Cleaning</h3>
+                        <p>We wash, dry, and iron with care.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3>Free Delivery</h3>
+                        <p>Fresh laundry delivered back to you.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order" class="order-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Place Your Order</h2>
+                <p>Calculate your price and book instantly via WhatsApp.</p>
+            </div>
+
+            <div class="order-wrapper">
+                <form id="order-form">
+                    <div class="form-group">
+                        <label for="customer-name">Full Name</label>
+                        <input type="text" id="customer-name" class="form-control" placeholder="Enter your name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service-type">Service Type</label>
+                        <select id="service-type" class="form-control">
+                            <option value="Dry Cleaning">Dry Cleaning ($5/item)</option>
+                            <option value="Wash & Laundry">Wash & Laundry ($2/item)</option>
+                            <option value="Curtain Laundry">Curtain Laundry ($8/set)</option>
+                            <option value="Suits Cleaning">Suits Cleaning ($7/suit)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">Number of Items</label>
+                        <input type="number" id="quantity" class="form-control" value="1" min="1" required>
+                    </div>
+
+
+
+                    <button type="button" id="send-order-btn" class="btn btn-whatsapp" style="width: 100%;">
+                        <i class="fab fa-whatsapp" style="font-size: 1.2rem;"></i> Send Order via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Location</h2>
+            </div>
+            <div class="location-container">
+                <div class="location-info">
+                    <h3>Visit Us</h3>
+                    <div class="location-item">
+                        <i class="fas fa-map-marker-alt location-icon"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Wadada Guureeye, Somalia</p>
+                        </div>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-phone-alt location-icon"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+252 907 633 646</p>
+                        </div>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-clock location-icon"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Sat - Thu: 8:00 AM - 8:00 PM<br>Fri: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15947.536767784033!2d45.3182!3d2.0469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3d5843c0c324e937%3A0x628043606d4f6470!2sMogadishu%2C%20Somalia!5e0!3m2!1sen!2s!4v1645000000000!5m2!1sen!2s"
+                        allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 MCC Laundry. Startup Edition.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
